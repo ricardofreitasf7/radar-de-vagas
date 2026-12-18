@@ -1,0 +1,255 @@
+{
+  "_sobre": "Configuração de exemplo. Troque caminhos, termos, região e empresas-alvo pelos do seu perfil.",
+  "triagem": {
+    "max_dias": 30,
+    "nota_minima": 40,
+    "caminhos": {
+      "ia": {
+        "titulo": [
+          "ia",
+          "ai",
+          "inteligencia artificial",
+          "artificial intelligence",
+          "genai",
+          "llm",
+          "machine learning",
+          "automacao",
+          "automation",
+          "automacoes",
+          "rpa",
+          "n8n",
+          "agentes",
+          "agent",
+          "agents",
+          "chatbot",
+          "forward deployed",
+          "fde",
+          "solutions engineer",
+          "engenheiro de solucoes",
+          "integracao",
+          "integracoes",
+          "integration",
+          "integrations",
+          "hiperautomacao",
+          "low code",
+          "low-code",
+          "python"
+        ],
+        "descricao": [
+          "llm",
+          "rag",
+          "agentes",
+          "openai",
+          "claude",
+          "langchain",
+          "mcp",
+          "n8n",
+          "python",
+          "apis",
+          "api rest",
+          "automacao",
+          "power automate",
+          "make",
+          "zapier"
+        ]
+      },
+      "suporte_noc": {
+        "titulo": [
+          "noc",
+          "monitoramento",
+          "monitoracao",
+          "observabilidade",
+          "suporte",
+          "service desk",
+          "help desk",
+          "helpdesk",
+          "sustentacao",
+          "infraestrutura",
+          "infra",
+          "operacoes",
+          "cloud",
+          "sysadmin",
+          "redes",
+          "datacenter",
+          "data center"
+        ],
+        "descricao": [
+          "zabbix",
+          "grafana",
+          "prometheus",
+          "linux",
+          "windows server",
+          "active directory",
+          "redes",
+          "chamados",
+          "itil",
+          "monitoramento",
+          "noturno",
+          "12x36"
+        ],
+        "exige_na_descricao": [
+          "ti",
+          "tecnologia",
+          "sistemas",
+          "rede",
+          "redes",
+          "servidor",
+          "servidores",
+          "infraestrutura",
+          "windows",
+          "linux",
+          "chamados",
+          "noc",
+          "monitoramento",
+          "cloud",
+          "service desk",
+          "help desk",
+          "banco de dados",
+          "sql"
+        ],
+        "turno_preferido": [
+          "noturno",
+          "noturna",
+          "madrugada",
+          "12x36",
+          "turno da noite",
+          "night",
+          "plantao",
+          "escala"
+        ],
+        "so_turno_ou_remoto_ou_regiao": true
+      }
+    },
+    "regiao": [
+      "campinas",
+      "valinhos",
+      "vinhedo",
+      "sumare",
+      "hortolandia",
+      "paulinia",
+      "indaiatuba"
+    ],
+    "excluir_empresa": [
+      "confidencial",
+      "carreiras confidenciais",
+      "empresa confidencial"
+    ],
+    "excluir_titulo": [
+      "automacao industrial",
+      "eletrica",
+      "eletrico",
+      "eletricista",
+      "eletrotecnica",
+      "clp",
+      "instrumentacao",
+      "mecanica",
+      "mecanico",
+      "manutencao",
+      "tecnico de campo",
+      "field",
+      "coordenador",
+      "coordenadora",
+      "gerente",
+      "head",
+      "diretor",
+      "diretora",
+      "senior",
+      "sr",
+      "especialista",
+      "lead",
+      "tech lead",
+      "staff",
+      "principal",
+      "agente de atendimento",
+      "agentes de atendimento",
+      "atendente de loja",
+      "vendas",
+      "vendedor",
+      "comercial",
+      "sdr",
+      "telemarketing",
+      "pcd",
+      "diaria",
+      "motorista",
+      "auxiliar administrativo"
+    ],
+    "sinais_bons": [
+      "junior",
+      "jr",
+      "trainee",
+      "estagio",
+      "noturno",
+      "12x36",
+      "remoto",
+      "n8n",
+      "llm",
+      "agentes",
+      "rag",
+      "zabbix",
+      "grafana",
+      "linux"
+    ],
+    "sinais_ruins": [
+      "ingles fluente",
+      "fluent english",
+      "advanced english",
+      "ingles avancado",
+      "superior completo",
+      "graduacao completa",
+      "ensino superior completo",
+      "bacharelado completo",
+      "5 anos de experiencia",
+      "cinco anos"
+    ],
+    "empresas_alvo": [
+      "empresa alvo",
+      "vastera"
+    ]
+  },
+  "ats": {
+    "_como": "APIs públicas oficiais, sem login. No Chrome, abra a URL da API numa aba nova e rode o Radar na própria página (mesma origem). 'verificar: true' = ainda não confirmado; se der 404, mude enabled para false e registre.",
+    "greenhouse": [
+      {
+        "empresa": "EBANX",
+        "slug": "ebanx",
+        "enabled": true,
+        "verificar": false
+      },
+      {
+        "empresa": "Wellhub",
+        "slug": "gympass",
+        "enabled": true,
+        "verificar": true
+      },
+      {
+        "empresa": "QuintoAndar",
+        "slug": "quintoandar",
+        "enabled": true,
+        "verificar": true
+      },
+      {
+        "empresa": "Nubank",
+        "slug": "nubank",
+        "enabled": true,
+        "verificar": true
+      },
+      {
+        "empresa": "VTEX",
+        "slug": "vtex",
+        "enabled": true,
+        "verificar": true
+      }
+    ],
+    "lever": [],
+    "ashby": [],
+    "urls": {
+      "greenhouse": "https://boards-api.greenhouse.io/v1/boards/<slug>/jobs?content=true",
+      "lever": "https://api.lever.co/v0/postings/<slug>?mode=json",
+      "ashby": "https://api.ashbyhq.com/posting-api/job-board/<slug>"
+    }
+  },
+  "paginas_carreira": {
+    "_como": "Páginas de carreira de empresas-alvo. O Radar.jsonLd lê vagas marcadas com schema.org/JobPosting.",
+    "lista": []
+  }
+}

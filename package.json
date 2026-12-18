@@ -1,0 +1,10 @@
+{
+  "name": "radar-de-vagas",
+  "version": "1.0.0",
+  "description": "Coleta, deduplica e pontua vagas de várias fontes com uma nota explicável de aderência ao perfil.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/radar.test.js && node test/score.test.js"
+  },
+  "engines": { "node": ">=18" }
+}

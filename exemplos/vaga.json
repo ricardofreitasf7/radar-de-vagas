@@ -1,0 +1,16 @@
+{
+  "_sobre": "Vaga fictícia já extraída (campos que o agente preenche ao ler a descrição).",
+  "titulo": "Desenvolvedor(a) Júnior de Agentes de IA",
+  "empresa": "Vastera Distribuição",
+  "familia": "dev_ia",
+  "senioridade": "junior",
+  "local_tipo": "remoto_br",
+  "obrigatorios": [{ "tag": "python", "texto": "Python" }, { "tag": "llm", "texto": "LLMs" }, { "tag": "sql", "texto": "SQL" }],
+  "desejaveis": [{ "tag": "rag", "texto": "RAG" }, { "tag": "kubernetes", "texto": "Kubernetes" }],
+  "salario_min": 4000,
+  "salario_max": 5500,
+  "ingles_fluente_obrigatorio": false,
+  "graduacao_obrigatoria": false,
+  "beneficios": ["saude", "vr_va", "home_office"],
+  "crescimento": ["ia_generativa", "capacitacao"]
+}

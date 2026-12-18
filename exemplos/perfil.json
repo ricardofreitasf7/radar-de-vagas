@@ -1,0 +1,9 @@
+{
+  "_sobre": "Perfil fictício de exemplo. 1 = domina, 0.5 = conhece, ausente = não tem.",
+  "competencias": { "python": 1, "sql": 0.5, "llm": 1, "rag": 1, "n8n": 1, "docker": 0.5, "apis": 1, "ingles": 0.5 },
+  "aceita_mudanca": true,
+  "salario_min": 3000,
+  "salario_meta": 5000,
+  "ingles": "intermediario",
+  "graduacao_concluida": false
+}
